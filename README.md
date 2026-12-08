@@ -52,6 +52,8 @@ The goal is to build hands-on experience through practical labs, troubleshooting
 
 ## Learning Approach
 
-Each lab documents its objective, environment, tools, methodology, results, troubleshooting experience, and key takeaw
+Each lab documents its objective, environment, tools, methodology, results, troubleshooting experience, and key takeaways.
+
+
 *This repository is continuously updated as I complete more
 
